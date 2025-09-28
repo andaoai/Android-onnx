@@ -1,0 +1,47 @@
+{
+    "version": 4,
+    "configurations": [
+        {
+            "name": "Android ARM64",
+            "includePath": [
+                "${workspaceFolder}/app/src/main/jni/**",
+                "${workspaceFolder}/app/src/main/jni/opencv-4.12.0-android-sdk/sdk/native/jni/include",
+                "${workspaceFolder}/app/src/main/jni/ncnn-20250503-android/arm64-v8a/include",
+                "D:/software/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include",
+                "D:/software/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android"
+            ],
+            "defines": [
+                "ANDROID",
+                "__ANDROID_API__=21",
+                "__aarch64__",
+                "NCNN_VULKAN"
+            ],
+            "compilerPath": "D:/software/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/bin/aarch64-linux-android21-clang++.cmd",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-gcc-arm64",
+            "configurationProvider": "ms-vscode.cmake-tools"
+        },
+        {
+            "name": "Android ARM32",
+            "includePath": [
+                "${workspaceFolder}/app/src/main/jni/**",
+                "${workspaceFolder}/app/src/main/jni/opencv-mobile-4.12.0-android/sdk/native/jni/include",
+                "${workspaceFolder}/app/src/main/jni/ncnn-20250503-android/armeabi-v7a/include",
+                "D:/software/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include",
+                "D:/software/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/arm-linux-androideabi"
+            ],
+            "defines": [
+                "ANDROID",
+                "__ANDROID_API__=21",
+                "__arm__",
+                "NCNN_VULKAN"
+            ],
+            "compilerPath": "D:/software/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/bin/armv7a-linux-androideabi21-clang++.cmd",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-gcc-arm",
+            "configurationProvider": "ms-vscode.cmake-tools"
+        }
+    ]
+}

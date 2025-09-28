@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Android Debug (C++)",
+            "type": "cppdbg",
+            "request": "attach",
+            "program": "${workspaceFolder}/app/build/intermediates/cmake/debug/obj/arm64-v8a/libyolov8ncnn.so",
+            "processId": "${command:pickProcess}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/software/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/windows-x86_64/bin/gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "environment": [
+                {
+                    "name": "ANDROID_NDK_ROOT",
+                    "value": "D:/software/Android/Sdk/ndk/26.1.10909125"
+                }
+            ]
+        }
+    ]
+}

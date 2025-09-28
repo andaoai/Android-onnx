@@ -1,0 +1,44 @@
+{
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.sourceDirectory": "${workspaceFolder}/app/src/main/cpp",
+    "cmake.configureOnOpen": false,
+    "files.associations": {
+        "*.service": "ini",
+        "*.h": "cpp",
+        "*.cpp": "cpp",
+        "*.gradle": "groovy",
+        "string": "cpp",
+        "vector": "cpp"
+    },
+    "C_Cpp.default.cppStandard": "c++17",
+
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nullAnalysis.mode": "automatic",
+    "terminal.integrated.profiles.windows": {
+        "MSYS2 MINGW64": {
+            "path": "D:\\software\\msys64\\usr\\bin\\bash.exe",
+            "args": ["-l", "-i"],
+            "env": {
+                "MSYSTEM": "MINGW64",
+                "CHERE_INVOKING": "1",
+                "ANDROID_HOME": "D:/software/Android/Sdk",
+                "ANDROID_NDK_ROOT": "D:/software/Android/Sdk/ndk/26.1.10909125"
+            },
+            "icon": "terminal-bash"
+        },
+        "PowerShell": {
+            "source": "PowerShell",
+            "icon": "terminal-powershell",
+            "env": {
+                "ANDROID_HOME": "D:\\software\\Android\\Sdk",
+                "ANDROID_NDK_ROOT": "D:\\software\\Android\\Sdk\\ndk\\26.1.10909125"
+            }
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "terminal.integrated.env.windows": {
+        "ANDROID_HOME": "D:\\software\\Android\\Sdk",
+        "ANDROID_NDK_ROOT": "D:\\software\\Android\\Sdk\\ndk\\26.1.10909125"
+    }
+}

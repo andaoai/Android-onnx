@@ -1,0 +1,249 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+
+
+        {
+            "label": "Java Build Debug (with JDK)",
+            "type": "shell",
+            "command": "./gradlew",
+            "args": ["assembleDebug"],
+            "options": {
+                "env": {
+                    "JAVA_HOME": "D:\\Java\\jdk-18.0.1.1",
+                    "PATH": "D:\\Java\\jdk-18.0.1.1\\bin;${env:PATH}"
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Java Build Release (with JDK)",
+            "type": "shell",
+            "command": "./gradlew",
+            "args": ["assembleRelease"],
+            "options": {
+                "env": {
+                    "JAVA_HOME": "D:\\Java\\jdk-18.0.1.1",
+                    "PATH": "D:\\Java\\jdk-18.0.1.1\\bin;${env:PATH}"
+                }
+            },
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Java Clean Build (with JDK)",
+            "type": "shell",
+            "command": "./gradlew",
+            "args": ["clean", "assembleDebug"],
+            "options": {
+                "env": {
+                    "JAVA_HOME": "D:\\Java\\jdk-18.0.1.1",
+                    "PATH": "D:\\Java\\jdk-18.0.1.1\\bin;${env:PATH}"
+                }
+            },
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Java Install Debug APK (with JDK)",
+            "type": "shell",
+            "command": "./gradlew",
+            "args": ["installDebug"],
+            "options": {
+                "env": {
+                    "JAVA_HOME": "D:\\Java\\jdk-18.0.1.1",
+                    "PATH": "D:\\Java\\jdk-18.0.1.1\\bin;${env:PATH}"
+                }
+            },
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Java Build and Install (Complete)",
+            "type": "shell",
+            "command": "./gradlew",
+            "args": ["assembleDebug", "installDebug"],
+            "options": {
+                "env": {
+                    "JAVA_HOME": "D:\\Java\\jdk-18.0.1.1",
+                    "PATH": "D:\\Java\\jdk-18.0.1.1\\bin;${env:PATH}"
+                }
+            },
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Java Check Dependencies",
+            "type": "shell",
+            "command": "./gradlew",
+            "args": ["dependencies"],
+            "options": {
+                "env": {
+                    "JAVA_HOME": "D:\\Java\\jdk-18.0.1.1",
+                    "PATH": "D:\\Java\\jdk-18.0.1.1\\bin;${env:PATH}"
+                }
+            },
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Java Lint Check",
+            "type": "shell",
+            "command": "./gradlew",
+            "args": ["lint"],
+            "options": {
+                "env": {
+                    "JAVA_HOME": "D:\\Java\\jdk-18.0.1.1",
+                    "PATH": "D:\\Java\\jdk-18.0.1.1\\bin;${env:PATH}"
+                }
+            },
+            "group": "test",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Java Test",
+            "type": "shell",
+            "command": "./gradlew",
+            "args": ["test"],
+            "options": {
+                "env": {
+                    "JAVA_HOME": "D:\\Java\\jdk-18.0.1.1",
+                    "PATH": "D:\\Java\\jdk-18.0.1.1\\bin;${env:PATH}"
+                }
+            },
+            "group": "test",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "ADB Install APK",
+            "type": "shell",
+            "command": "adb",
+            "args": ["install", "-r", "app/build/outputs/apk/debug/com.htvision.htinference-debug.apk"],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "ADB Start App",
+            "type": "shell",
+            "command": "adb",
+            "args": ["shell", "am", "start", "-n", "com.htvision.htinference/.MainActivity"],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "ADB Clear Logcat",
+            "type": "shell",
+            "command": "adb",
+            "args": ["logcat", "-c"],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "ADB Monitor Logs",
+            "type": "shell",
+            "command": "adb",
+            "args": ["logcat", "-s", "MainActivity:*", "HTInference:*", "SteelBeamProcessor:*", "SteelBeamSegmentation:*", "*:E"],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "new"
+            },
+            "isBackground": true,
+            "problemMatcher": []
+        },
+        {
+            "label": "Build, Install and Monitor (Complete Workflow)",
+            "dependsOrder": "sequence",
+            "dependsOn": [
+                "Java Build Debug (with JDK)",
+                "ADB Install APK",
+                "ADB Clear Logcat",
+                "ADB Start App",
+                "ADB Monitor Logs"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
