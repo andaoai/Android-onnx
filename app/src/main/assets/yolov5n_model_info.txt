@@ -1,0 +1,76 @@
+# YOLOv5n Model Information
+
+This directory is designed for the YOLOv5n ONNX model file.
+
+## Required Model
+- Filename: `yolov5n.onnx`
+- Model size: ~4MB (nano version)
+- Input shape: 1x3x640x640 (batch x channels x height x width)
+- Output shape: 1x25200x85 (25200 detections x 85 values each)
+
+## Model Details
+- **Model**: YOLOv5n (nano version - smallest and fastest)
+- **Framework**: ONNX Runtime
+- **Input**: RGB image 640x640 pixels
+- **Output**: Object detections with bounding boxes and class probabilities
+- **Classes**: 80 COCO classes
+- **Confidence threshold**: 0.25 (configurable)
+- **IoU threshold**: 0.45 (configurable)
+
+## How to Get the Model
+
+### Option 1: Export from PyTorch
+```bash
+# Install requirements
+pip install torch torchvision onnx
+
+# Export YOLOv5n to ONNX
+python export.py --weights yolov5n.pt --include onnx
+```
+
+### Option 2: Download Pre-trained
+Download from official sources:
+- https://github.com/ultralytics/yolov5/releases
+- https://huggingface.co/ultralytics/yolov5
+
+### Option 3: Convert from Other Formats
+Use ONNX tools to convert from:
+- TensorFlow models
+- CoreML models
+- Other ONNX-compatible formats
+
+## Supported Classes (COCO)
+person, bicycle, car, motorcycle, airplane, bus, train, truck, boat, traffic light,
+fire hydrant, stop sign, parking meter, bench, bird, cat, dog, horse, sheep, cow,
+elephant, bear, zebra, giraffe, backpack, umbrella, handbag, tie, suitcase, frisbee,
+skis, snowboard, sports ball, kite, baseball bat, baseball glove, skateboard, surfboard,
+tennis racket, bottle, wine glass, cup, fork, knife, spoon, bowl, banana, apple,
+sandwich, orange, broccoli, carrot, hot dog, pizza, donut, cake, chair, couch,
+potted plant, bed, dining table, toilet, tv, laptop, mouse, remote, keyboard, cell phone,
+microwave, oven, toaster, sink, refrigerator, book, clock, vase, scissors, teddy bear,
+hair drier, toothbrush
+
+## Performance Expectations
+- **Input preprocessing**: ~10-30ms
+- **ONNX inference**: ~50-150ms (device dependent)
+- **Post-processing**: ~5-20ms
+- **Total time**: ~65-200ms per image
+
+## Device Compatibility
+- Minimum: Android 8.0+ (API 26+)
+- Recommended: Android 10+ (API 29+)
+- Camera: Required rear camera
+- RAM: At least 2GB recommended
+
+## Usage Instructions
+1. Place `yolov5n.onnx` in this assets folder
+2. Run the app
+3. Grant camera permission
+4. Open camera and capture image
+5. Tap "Run Detection" to detect objects
+
+## Troubleshooting
+- If model fails to load, check file size and format
+- If detection is slow, try smaller image sizes
+- If accuracy is low, adjust confidence thresholds
+- Ensure camera permission is granted

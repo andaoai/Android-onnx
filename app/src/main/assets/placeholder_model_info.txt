@@ -1,0 +1,22 @@
+# Sample ONNX Model Placeholder
+
+This directory is intended for ONNX model files (.onnx).
+
+To use this demo:
+
+1. Add a real ONNX model file named "model.onnx" in this directory
+2. Or modify the model path in the MainActivity.kt to point to your specific model file
+
+Example models you can use:
+- Sentiment analysis models (text classification)
+- Image classification models (MobileNet, ResNet, etc.)
+- Numeric prediction models
+- Any other ONNX-compatible model
+
+The current implementation is designed to work with models that have:
+- Single input tensor
+- Single output tensor
+- Float32 data type
+- Various input shapes (1D, 2D, 3D, 4D supported)
+
+For more information about ONNX models, visit: https://onnx.ai/

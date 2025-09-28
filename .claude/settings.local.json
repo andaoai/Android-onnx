@@ -4,7 +4,17 @@
       "Bash(git add:*)",
       "Bash(git rm:*)",
       "Bash(git commit:*)",
-      "Bash(./gradlew:*)"
+      "Bash(./gradlew:*)",
+      "Bash(.gradlew build)",
+      "Bash(cmd:*)",
+      "Bash(JAVA_HOME=\"D:\\Java\\jdk-18.0.1.1\" PATH=\"D:\\Java\\jdk-18.0.1.1\\bin:$PATH\" ./gradlew:*)",
+      "Bash(JAVA_HOME=\"D:\\Java\\jdk-18.0.1.1\" PATH=\"D:\\Java\\jdk-18.0.1.1\\bin;$env:PATH\" ./gradlew assembleDebug)",
+      "Bash(set:*)",
+      "Bash(.gradlew.bat:*)",
+      "Bash(java -version)",
+      "Bash(echo:*)",
+      "Bash(export:*)",
+      "Bash(adb:*)"
     ],
     "deny": [],
     "ask": []
